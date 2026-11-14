@@ -12,6 +12,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24163280
 repository-code: "https://github.com/Musaddiq625/pueblo"
+url: "https://doi.org/10.5281/zenodo.24163280"
 license: MIT
 version: "v1.0.0"
 date-released: 2026-11-12
