@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "El Pueblo de los Muertos — a village where nine AI spirits solve the case themselves"
+abstract: "A Día de los Muertos village sim where nine autonomous AI spirits — each driven by a local open-weight LLM — solve a stolen-portrait case themselves. The model proposes; a deterministic Dart engine decides what is true."
+authors:
+  - given-names: Musaddiq Ahmed
+    family-names: Khan
+    alias: Musaddiq625
+    orcid: "https://orcid.org/0009-0006-4505-9075"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24163280
+repository-code: "https://github.com/Musaddiq625/pueblo"
+license: MIT
+version: "v1.0.0"
+date-released: 2026-11-12
+keywords:
+  - flutter
+  - flame
+  - dart
+  - game-engine
+  - mobile-game
+  - local-llm
+  - ai-agents
+  - multi-agent
+  - simulation
+  - game
+  - on-device-ai

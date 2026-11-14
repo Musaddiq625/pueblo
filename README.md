@@ -4,6 +4,8 @@
 
 # El Pueblo de los Muertos 🕯️
 
+[![DOI](https://zenodo.org/badge/1442329338.svg)](https://doi.org/10.5281/zenodo.24163280)
+
 **Nine AI spirits. One stolen portrait. No scripts — they solve it themselves.**
 
 - **Every spirit is a real AI agent** — each one runs on a small open-weight
