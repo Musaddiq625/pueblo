@@ -4,6 +4,9 @@
 
 # El Pueblo de los Muertos 🕯️
 
+Nine AI spirits live in a village of the dead — each powered by its own **local open-weight LLM running on-device**. They gossip, remember, suspect, and solve a murder themselves: no scripts, no human in the loop. A deterministic Dart engine owns facts and verdicts while the models own personality — production-grade multi-agent architecture inside a Flutter + Flame game.
+
+
 [![DOI](https://zenodo.org/badge/1442329338.svg)](https://doi.org/10.5281/zenodo.24163280)
 
 **Nine AI spirits. One stolen portrait. No scripts — they solve it themselves.**
